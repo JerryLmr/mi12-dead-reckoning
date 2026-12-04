@@ -161,7 +161,33 @@ export default function HomeScreen() {
           V1.2 - Localisation sur Google Maps
         </Text>
       </Pressable>
-
+      {/* V2.1 - Estimation adaptative du pas */}
+      <Pressable
+        onPress={() => router.push("/stride-model-test")}
+        style={[styles.navigationButton, { backgroundColor: "#b45309" }]}
+      >
+        <Text style={styles.navigationButtonText}>
+          V2.1 - Estimation adaptative du pas
+        </Text>
+      </Pressable>
+      {/* V2.2a - Réduction des oscillations du cap */}
+      <Pressable
+        onPress={() => router.push("/heading-smoothing-test")}
+        style={[styles.navigationButton, { backgroundColor: "#7c3aed" }]}
+      >
+        <Text style={styles.navigationButtonText}>
+          V2.2a - Réduction des oscillations du cap
+        </Text>
+      </Pressable>
+      {/* V2.3 - Intégration et validation PDR */}
+      <Pressable
+        onPress={() => router.push("/localization-map-v23")}
+        style={[styles.navigationButton, { backgroundColor: "#0f766e" }]}
+      >
+        <Text style={styles.navigationButtonText}>
+          V2.3 - Intégration et validation PDR
+        </Text>
+      </Pressable>
       <Text style={styles.subtitle}>Test de l'accéléromètre</Text>
 
       <View style={styles.card}>

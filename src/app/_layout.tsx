@@ -15,6 +15,18 @@ export default function RootLayout() {
         options={{ title: "Localisation 2D" }}
       />
       <Stack.Screen name="localization-map" options={{ headerShown: false }} />
+      <Stack.Screen
+        name="stride-model-test"
+        options={{ title: "V2.1 — Longueur du pas" }}
+      />
+      <Stack.Screen
+        name="heading-smoothing-test"
+        options={{ title: "V2.2a — Oscillations du cap" }}
+      />
+      <Stack.Screen
+        name="localization-map-v23"
+        options={{ title: "V2.3 - PDR PG1" }}
+      />
     </Stack>
   );
 }

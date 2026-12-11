@@ -27,6 +27,13 @@ export default function RootLayout() {
         name="localization-map-v23"
         options={{ title: "V2.3 - PDR PG1" }}
       />
+      <Stack.Screen
+        name="localization-map-v24"
+        options={{
+          title: "V2.4 — PG1 Comparaison",
+          headerShown: false,
+        }}
+      />
     </Stack>
   );
 }

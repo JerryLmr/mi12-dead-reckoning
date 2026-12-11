@@ -188,6 +188,20 @@ export default function HomeScreen() {
           V2.3 - Intégration et validation PDR
         </Text>
       </Pressable>
+      <Pressable
+        onPress={() => router.push("/localization-map-v24")}
+        style={{
+          backgroundColor: "#2563eb",
+          padding: 16,
+          borderRadius: 12,
+          marginTop: 12,
+          alignItems: "center",
+        }}
+      >
+        <Text style={{ color: "white", fontSize: 16, fontWeight: "600" }}>
+          V2.4 — PG1 · Comparaison
+        </Text>
+      </Pressable>
       <Text style={styles.subtitle}>Test de l'accéléromètre</Text>
 
       <View style={styles.card}>
